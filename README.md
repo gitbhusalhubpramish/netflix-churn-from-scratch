@@ -4,7 +4,7 @@ In this project I have applied Decision tree from scratch in [netflix-churn](htt
 
 <img src="visual.jpg"/>
 
-This is what the accuracy of model in training and test looks like in defferent depth. I have rendered 9 models in the [preview](https://netflix-churn-decision-tree.streamlit.app/)
+This is what the accuracy of model in training and test looks like in defferent depth. I have rendered 9 models in the [preview](https://netflix-churn.prit.hackclub.app/)
 
 ## Small intro to Decision Tree
 
