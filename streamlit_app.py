@@ -148,7 +148,7 @@ for i in range(1,10):
 	if submited:
 		data = pd.DataFrame({"age":age, "subscription_type": subt, "watch_hours": watchhour, "monthly_fee": fee}, index=[0])
 		prd = data.apply(lambda x: run_tree(tree, x), axis=1)
-		st.write('''the user''', ''' churned''' if prd else '''didn't churned''')
+		st.write('''the user''', ''' churned''' if prd[0] else '''didn't churned''')
 	
 	
 	
