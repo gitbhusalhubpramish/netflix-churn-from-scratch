@@ -138,8 +138,8 @@ for i in range(1,10):
 
 
 	st.write('''### Test your self''')
-	st.write('''test the model your self''')
-	with st.form(key = "test"):
+	st.write('''test the model your self''', i)
+	with st.form(key = i):
 		age = int(st.number_input("Enter age"))
 		subt = st.selectbox("subscription type", ["Basic", "Premium", "Standerd"])
 		watchhour = int(st.number_input("Enter watch hour"))
