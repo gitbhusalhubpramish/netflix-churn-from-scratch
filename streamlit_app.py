@@ -6,7 +6,7 @@ from sklearn.metrics import accuracy_score
 import numpy as np
 import graphviz
 
-st.page_config(page_title="Netflix Churn Predictor")
+st.page_config(page_title="Netflix Churn Predictor", page_icon="dataset-cover.jpg")
 
 st.write('''## Data(set)''')
 st.write('''This ML project uses [netflix-churn](https://www.kaggle.com/datasets/abdulwadood11220/netflix-customer-churn-dataset) dataset from kaggle wihich provides us the data of users and whether they churned(cancel their subscription) or not.''')
