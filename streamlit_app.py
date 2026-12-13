@@ -135,4 +135,21 @@ for i in range(1,10):
 	acc["test"].append(accuracy_score(prediction, ytest))
 	acc["train"].append(accuracy_score(predictiontrain, ytrain))
 	accchat.line_chart(acc)
+
+
+	st.write('''### Test your self''')
+	st.write('''test the model your self''')
+	with st.form(key = "test"):
+		age = int(st.number_input("Enter age"))
+		subt = st.selectbox("subscription type", ["Basic", "Premium", "Standerd"])
+		watchhour = int(st.number_input("Enter watch hour"))
+		fee = int(st.number_input("enter monthlly fees($)"))
+		submited = st.form_submit_button("predict")
+	if submited:
+		data = pd.DataFrame({"age":age, "subscription_type": subt, "watch_hours": watchhour, "monthly_fee": fee})
+		prd = data.apply(lambda x: run_tree(tree, x), axis=1)
+		st.write('''your house prize is''', prd)
 	
+	
+	
+
