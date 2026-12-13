@@ -146,7 +146,7 @@ for i in range(1,10):
 		fee = int(st.number_input("enter monthlly fees($)"))
 		submited = st.form_submit_button("predict")
 	if submited:
-		data = pd.DataFrame({"age":age, "subscription_type": subt, "watch_hours": watchhour, "monthly_fee": fee})
+		data = pd.DataFrame({"age":age, "subscription_type": subt, "watch_hours": watchhour, "monthly_fee": fee}, index=[0])
 		prd = data.apply(lambda x: run_tree(tree, x), axis=1)
 		st.write('''your house prize is''', prd)
 	
